@@ -1,5 +1,11 @@
 # @bunny.net/astro-adapter
 
+## 0.1.1
+
+### Patch Changes
+
+- [`6a800fe`](https://github.com/BunnyWay/bunny-adapters/commit/6a800feb4180c27b42ec3ed153b515c30f638c76) Thanks [@bogdan-at-bunny](https://github.com/bogdan-at-bunny)! - Update `esbuild` to 0.28 and `@bunny.net/edgescript-sdk` to 0.13. The `esbuild` option now receives esbuild 0.28 build options.
+
 ## 0.1.0
 
 The first release. It runs an Astro 7 project on bunny.net Edge Scripting.
