@@ -72,17 +72,17 @@
     "prepublishOnly": "npm run build"
   },
   "dependencies": {
-    "@bunny.net/edgescript-sdk": "^0.12.1",
-    "esbuild": "^0.25.0"
+    "@bunny.net/edgescript-sdk": "^0.13.0",
+    "esbuild": "^0.28.2"
   },
   "peerDependencies": {
     "astro": "^7.0.0"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.0",
-    "@types/node": "^26.2.0",
-    "astro": "^7.2.3",
-    "publint": "^0.3.0",
-    "typescript": "^5.7.0"
+    "@arethetypeswrong/cli": "^0.18.5",
+    "@types/node": "^26.6.12",
+    "astro": "^7.5.0",
+    "publint": "^0.3.25",
+    "typescript": "^7.0.2"
   }
 }
